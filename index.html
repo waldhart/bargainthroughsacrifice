@@ -26,6 +26,7 @@
     <svg class="krone"><use href="#krone"/></svg><span>BTS</span>
   </a>
   <nav class="nav__links" aria-label="Hauptnavigation">
+    <a href="#single">Neue Single</a>
     <a href="#band">Band</a>
     <a href="#mitglieder">Mitglieder</a>
     <a href="#tour">Tour</a>
@@ -48,9 +49,62 @@
       <p class="hero__slogan">Sechs Seelen. Ein Vertrag. Keine Rückgabe.</p>
       <div class="hero__knoepfe">
         <a class="knopf knopf--voll" href="https://waldhart.github.io/taraksherb/" target="_blank" rel="noopener">Tickets sichern</a>
-        <a class="knopf" href="#merch">Zum Merch</a>
+        <a class="knopf" href="#single">Neue Single hören</a>
       </div>
       <p class="hero__fussnote">Tickets sind ausverkauft, abgesagt oder verboten worden. Der Knopf funktioniert trotzdem. Er führt Sie nur woanders hin.</p>
+    </div>
+  </section>
+
+  <!-- NEUE SINGLE -->
+  <section class="abschnitt abschnitt--breit" id="single">
+    <div class="abschnitt__kopf">
+      <p class="kicker">Neue Single · Jetzt kostenlos hören</p>
+      <h2>Schlacht von Gavins Brick</h2>
+      <p class="unterzeile">Die erste Single aus dem ewigen Eis. Aufgenommen direkt am Ort des Geschehens. Leider.</p>
+    </div>
+
+    <div class="single">
+      <figure class="single__cover">
+        <img src="bilder/single-gavins-brick.webp" width="1200" height="1200" alt="Single-Cover „Schlacht von Gavins Brick“: Kampf im Schneesturm vor einem Turm, ein lachender Rotschopf hält einen Ziegenkopf in die Höhe" loading="lazy">
+      </figure>
+
+      <div class="single__text">
+        <span class="marke marke--eis">Ab sofort</span>
+        <p>Es sollte ein ruhiger Ausflug ins Gebirge werden. Tazithrall hatte das Ziel ausgesucht. Das allein hätte uns warnen sollen.</p>
+        <p>Dann kamen die Ziegen. Was danach geschah, hat die Band in fünf Minuten Musik verarbeitet. Die Ziegen hatten diese Möglichkeit nicht.</p>
+        <p class="notiz">[Anmerkung der Redaktion: Cianuriel hat sich vom Inhalt der Single distanziert. Schriftlich, auf einer Motivationskarte: „Jedes Lebewesen verdient eine zweite Chance!“ Die Ziegen bekamen keine.]</p>
+
+        <div class="spieler" data-spieler>
+          <audio src="musik/schlacht-von-gavins-brick.mp3" preload="metadata" controls controlslist="nodownload"></audio>
+          <button class="spieler__knopf" type="button" aria-label="Abspielen" hidden>
+            <svg class="spieler__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="spieler__pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <div class="spieler__mitte" hidden>
+            <div class="spieler__titel">Schlacht von Gavins Brick <span>BTS</span></div>
+            <input class="spieler__leiste" type="range" min="0" max="100" step="0.1" value="0" aria-label="Position im Lied">
+            <div class="spieler__zeit"><span data-aktuell>0:00</span><span data-gesamt>5:01</span></div>
+          </div>
+        </div>
+
+        <div class="single__version">
+          <span class="marke marke--rot">Terrorcore-Version</span>
+          <p>Für alle, die es härter mögen. Theo hat die Regler übernommen. Wir konnten ihn nicht aufhalten, also haben wir es veröffentlicht.</p>
+        </div>
+        <div class="spieler spieler--hart" data-spieler>
+          <audio src="musik/schlacht-von-gavins-brick-terrorcore.mp3" preload="metadata" controls controlslist="nodownload"></audio>
+          <button class="spieler__knopf" type="button" aria-label="Terrorcore-Version abspielen" hidden>
+            <svg class="spieler__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="spieler__pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <div class="spieler__mitte" hidden>
+            <div class="spieler__titel">Schlacht von Gavins Brick <span>Terror-/Frenchcore</span></div>
+            <input class="spieler__leiste" type="range" min="0" max="100" step="0.1" value="0" aria-label="Position im Lied">
+            <div class="spieler__zeit"><span data-aktuell>0:00</span><span data-gesamt>3:17</span></div>
+          </div>
+        </div>
+        <p class="single__fussnote">Kostenlos. Ausnahmsweise. Crown war beim Meeting nicht anwesend.<br>Ohrstöpsel sind im Merch erhältlich. Leider ausverkauft.</p>
+      </div>
     </div>
   </section>
 
@@ -218,38 +272,38 @@
   <section class="abschnitt" id="tour">
     <div class="abschnitt__kopf">
       <p class="kicker">Live</p>
-      <h2>Die „Keine Rückgabe“-Tour</h2>
+      <h2>Kein Weg zurück – Die Eskalationstour</h2>
       <p class="unterzeile">Bitte beachten Sie die Hinweise. Wir meinen sie ernst.</p>
     </div>
     <ol class="tour">
       <li>
-        <span class="tour__datum">Tag 1</span>
-        <span class="tour__ort">Bridfordia, Unterstadt<small>Heimspiel. Dresscode: Kellner.</small></span>
-        <span class="marke marke--silber">Ausverkauft</span>
-      </li>
-      <li>
-        <span class="tour__datum">Tag 4</span>
+        <span class="tour__datum">16. Jan</span>
         <span class="tour__ort">Frostspitzen-Arena<small>Von Tazithrall ausgewählt. Jackenpflicht.</small></span>
         <span class="marke marke--eis">Jackenpflicht</span>
       </li>
       <li>
-        <span class="tour__datum">Tag 7</span>
-        <span class="tour__ort">Ein Wald, genaue Lage unbekannt<small>Cianuriel hat zugesagt, ohne zu fragen. Veranstalter: Wölfe.</small></span>
+        <span class="tour__datum">10. Apr</span>
+        <span class="tour__ort">Bridfordia, Unterstadt<small>Heimspiel.</small></span>
+        <span class="marke marke--silber">Ausverkauft</span>
+      </li>
+      <li>
+        <span class="tour__datum">22. Mai</span>
+        <span class="tour__ort">Tarak’s-Herb-Lichtung<small>Greenstock-Festival. Gastgeber: Waldhart &amp; Runara.</small></span>
         <span class="marke marke--violett">Restkarten</span>
       </li>
       <li class="tour__abgesagt">
-        <span class="tour__datum">Tag 9</span>
+        <span class="tour__datum">14. Aug</span>
         <span class="tour__ort">Mirabar<small>Grund der Absage: „Nein.“ Gez. T. Blume</small></span>
         <span class="marke marke--rot">Abgesagt</span>
       </li>
       <li>
-        <span class="tour__datum">Tag 12</span>
-        <span class="tour__ort">Hof der Rabenkönigin<small>Privatveranstaltung. Crown muss hin. Vertragliche Verpflichtung.</small></span>
+        <span class="tour__datum">23. Okt</span>
+        <span class="tour__ort">Hof der Rabenkönigin<small>Halloween-Ball. Privatveranstaltung. Crown muss hin. Vertragliche Verpflichtung.</small></span>
         <span class="marke marke--silber">Geschlossen</span>
       </li>
       <li>
-        <span class="tour__datum">Tag 15</span>
-        <span class="tour__ort">Ort wird noch bekannt gegeben<small>Die Halle wird nach unserem letzten Auftritt dort gerade neu gebaut.</small></span>
+        <span class="tour__datum">18. Dez</span>
+        <span class="tour__ort">Ort wird noch bekannt gegeben<small>Weihnachtskonzert. Die Halle wird nach unserem letzten Auftritt dort gerade neu gebaut.</small></span>
         <span class="marke marke--violett">Nur mit Haftpflicht</span>
       </li>
     </ol>
@@ -279,16 +333,9 @@
         <p class="preis">12 GM</p>
       </article>
       <article class="artikel">
-        <span class="marke marke--silber">Neu</span>
+        <span class="marke marke--silber">Demnächst</span>
         <h3>Album „Bargain Through Sacrifice“</h3>
-        <ol class="trackliste">
-          <li>Boy With Luv (For Myself) <em>(Crown)</em></li>
-          <li>Time to Die <em>(Theo)</em></li>
-          <li>Time to Talk <em>(Fjora)</em></li>
-          <li>Life Goes On <em>(Oraz)</em></li>
-          <li>Winter Day <em>(Tazithrall)</em></li>
-          <li>No Butter <em>(Cianuriel)</em></li>
-        </ol>
+        <p>Erscheint demnächst. Die Tracklist ist streng geheim. Selbst die Band kennt sie noch nicht.</p>
         <p class="preis">30 GM</p>
       </article>
       <article class="artikel">
@@ -484,6 +531,58 @@
   </div>
   <p class="fuss__copy">© Bitch It Records. Alle Rechte vorbehalten. Alle Seelen auch.</p>
 </footer>
+
+<script>
+  // Eigener Player für die Single. Ohne JavaScript bleibt der normale Audio-Player sichtbar.
+  document.querySelectorAll("[data-spieler]").forEach(function (box) {
+    var audio = box.querySelector("audio");
+    var knopf = box.querySelector(".spieler__knopf");
+    var mitte = box.querySelector(".spieler__mitte");
+    var leiste = box.querySelector(".spieler__leiste");
+    var aktuell = box.querySelector("[data-aktuell]");
+    var gesamt = box.querySelector("[data-gesamt]");
+    var zieht = false;
+
+    audio.controls = false;
+    knopf.hidden = false;
+    mitte.hidden = false;
+    box.classList.add("spieler--eigen");
+
+    function zeit(s) {
+      if (!isFinite(s)) return "0:00";
+      s = Math.floor(s);
+      return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+    }
+    function fuellen(p) { leiste.style.setProperty("--fortschritt", p + "%"); }
+
+    var labelPlay = knopf.getAttribute("aria-label");
+    knopf.addEventListener("click", function () {
+      if (audio.paused) audio.play(); else audio.pause();
+    });
+    audio.addEventListener("play", function () {
+      // immer nur eine Version gleichzeitig
+      document.querySelectorAll("[data-spieler] audio").forEach(function (a) { if (a !== audio) a.pause(); });
+      box.classList.add("spielt"); knopf.setAttribute("aria-label", "Pause");
+    });
+    audio.addEventListener("pause", function () { box.classList.remove("spielt"); knopf.setAttribute("aria-label", labelPlay); });
+    audio.addEventListener("loadedmetadata", function () { gesamt.textContent = zeit(audio.duration); });
+    audio.addEventListener("timeupdate", function () {
+      if (zieht || !audio.duration) return;
+      var p = audio.currentTime / audio.duration * 100;
+      leiste.value = p; fuellen(p);
+      aktuell.textContent = zeit(audio.currentTime);
+    });
+    audio.addEventListener("ended", function () { leiste.value = 0; fuellen(0); aktuell.textContent = "0:00"; });
+    leiste.addEventListener("input", function () {
+      zieht = true; fuellen(leiste.value);
+      if (audio.duration) aktuell.textContent = zeit(leiste.value / 100 * audio.duration);
+    });
+    leiste.addEventListener("change", function () {
+      if (audio.duration) audio.currentTime = leiste.value / 100 * audio.duration;
+      zieht = false;
+    });
+  });
+</script>
 
 </body>
 </html>

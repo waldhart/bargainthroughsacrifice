@@ -121,6 +121,70 @@ a { color: inherit; }
 
 .notiz { color: var(--violett); font-style: italic; font-size: 0.95em; }
 
+/* Neue Single */
+.single {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+  padding: clamp(18px, 3vw, 32px); border-radius: var(--radius);
+  background: var(--karte); border: 1px solid var(--rand); box-shadow: var(--schatten);
+}
+.single__cover { margin: 0; }
+.single__cover img {
+  width: 100%; height: auto; aspect-ratio: 1; border-radius: 12px; background: var(--indigo);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 60px rgba(140, 160, 255, 0.18);
+}
+.single__text p { margin: 16px 0 0; }
+.single__text .notiz { font-size: 15px; }
+.single__fussnote { font-size: 13px; color: var(--grau); }
+
+.spieler { margin-top: 26px; }
+.spieler audio { width: 100%; }
+.spieler [hidden] { display: none; }
+.spieler--eigen {
+  display: flex; align-items: center; gap: 16px;
+  padding: 14px 18px 14px 14px; border-radius: 999px;
+  background: rgba(6, 8, 24, 0.6); border: 1px solid var(--rand);
+}
+.spieler__knopf {
+  flex: none; display: grid; place-items: center; width: 56px; height: 56px;
+  border: 0; border-radius: 50%; cursor: pointer; color: var(--nacht);
+  background: linear-gradient(180deg, #f4f6ff, #b9c0e6);
+  box-shadow: 0 0 24px rgba(160, 170, 255, 0.35); transition: transform .2s;
+}
+.spieler__knopf:hover { transform: scale(1.06); }
+.spieler__knopf:focus-visible { outline: 2px solid var(--eis); outline-offset: 3px; }
+.spieler__knopf svg { width: 26px; height: 26px; fill: currentColor; }
+.spieler__pause, .spielt .spieler__play { display: none; }
+.spielt .spieler__pause { display: block; }
+.spieler__mitte { flex: 1; min-width: 0; }
+.spieler__titel {
+  font-family: var(--serif); font-weight: 700; font-size: 15px; line-height: 1.3;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.spieler__titel span { display: block; font-family: var(--text); font-weight: 500; font-size: 13px; color: var(--grau); }
+.spieler__leiste {
+  --fortschritt: 0%;
+  width: 100%; height: 6px; margin: 8px 0 4px; cursor: pointer;
+  -webkit-appearance: none; appearance: none; border-radius: 999px;
+  background: linear-gradient(90deg, var(--eis), var(--violett)) 0 / var(--fortschritt) 100% no-repeat, rgba(190, 200, 255, 0.18);
+}
+.spieler__leiste::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%; background: var(--silber); border: 0;
+}
+.spieler__leiste::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--silber); border: 0; }
+.single__version { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--rand); }
+.single__version p { margin-top: 10px; font-size: 15px; color: var(--silber-2); }
+.spieler--hart { margin-top: 14px; }
+.spieler--hart.spieler--eigen { border-color: rgba(255, 122, 138, 0.35); }
+.spieler--hart .spieler__knopf {
+  background: linear-gradient(180deg, #ffb3bd, #ff6b7d);
+  box-shadow: 0 0 24px rgba(255, 107, 125, 0.4);
+}
+.spieler--hart .spieler__leiste {
+  background: linear-gradient(90deg, #ff6b7d, #ffb3bd) 0 / var(--fortschritt) 100% no-repeat, rgba(255, 122, 138, 0.18);
+}
+.spieler__zeit { display: flex; justify-content: space-between; font-size: 12px; color: var(--grau); font-variant-numeric: tabular-nums; }
+
 /* Über uns */
 .fliesstext p { margin: 0 0 1em; }
 .fliesstext p:first-child::first-letter {
@@ -286,6 +350,8 @@ a { color: inherit; }
   .tour li { grid-template-columns: 1fr auto; }
   .tour__datum { grid-column: 1 / -1; font-size: 14px; }
   .hero__bild { aspect-ratio: 4 / 3; }
+  .single { grid-template-columns: minmax(0, 1fr); }
+  .spieler--eigen { border-radius: 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
